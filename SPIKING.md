@@ -23,7 +23,7 @@
 | S4′ | **R2 PASA; N y R FALLAN** | Sobre la red real (191 tramos de Ruta 32), con cierre de una calzada todo falla; cerrando las dos calzadas (19 cierres) pasa solo «hospital nacional» (R2), con límites. Ver ficha. |
 | S4 | PARCIAL | Red regional conecta; un corte en el parque da +77,6 min San José→Guápiles por alterna. Con «hospital más cercano» el parque afecta a 0 comunidades; recortar al corredor crea aislamientos falsos (ver ficha). |
 | S5 | **Lectura PASA; señal FALLA** | IMERG diario leído sin problema (317 días, 9 celdas). La lluvia de 12 días previa supera el p75 en 3 de 8 cierres (hacían falta 6); los tres son de ago–oct. Se muestra como contexto, no como señal. |
-| S6 | PASA | MapLibre carga el mock en dev, build y Pages (https://wguillendev.github.io/vantage/), sin errores de consola. |
+| S6 | PASA | MapLibre carga el mock en dev, build y Pages (https://wirobi.github.io/vantage/), sin errores de consola. |
 | S7 | PASA | WorldPop CRI 2020 (100 m): 31,5 MB por HTTPS, sin streaming; se recorta con `rasterio`. 946 290 personas en el `bbox` provisional `[-84.20, 9.95, -83.70, 10.30]`. Es una estimación modelada, no un censo. |
 | S8 | PASA | `graph.ts` (ya en `main`) coincide con la línea base y con los 4 candidatos del mock, incluido el aislamiento de c4 en T-03. |
 
